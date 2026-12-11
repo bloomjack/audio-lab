@@ -80,6 +80,7 @@ python -m audio_lab.cli run --scenario plan.json --backend wdmks --allow-hardwar
 - `docs/88k-validation.md` — 88.2/32: THD/SNR/АЧХ подтверждены; IMD не принят.
 - `docs/176k-validation.md` — 176.4/32: THD/SNR/АЧХ подтверждены; IMD не принят.
 - `docs/verifier-brief.md` — краткая справка для верификатора.
+- `docs/agent-git-playbook.md` — памятка ИИ-агентам по созданию, публикации и проверке Git-репозиториев.
 - `docs/stage3c-inventory.md` — матрица Stage 3C.
 - `docs/stage3c-report.md` — отчёт Stage 3C (baseline/THD+N/блокеры).
 - `docs/stage3c-calibration-plan.md` — план калибровки V/count/bit-perfect.

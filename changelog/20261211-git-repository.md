@@ -4,7 +4,7 @@
 
 - Создан репозиторий `bloomjack/ADC_Cosmos`; позже переименован в `bloomjack/audio-lab` и открыт публично.
 - Инициализирован Git, ветка `main`.
-- Первый коммит `385909d`: исходники, тесты, `docs/`, `scripts/`, `changelog/`, малые JSON-результаты и golden PCM.
+- Первый коммит `5b2c9f7`: исходники, тесты, `docs/`, `scripts/`, `changelog/`, малые JSON-результаты и golden PCM.
 - Настроен remote `origin` и выполнен push в `main`.
 
 ## Что не вошло в Git
@@ -16,4 +16,4 @@
 ## Проверка
 
 - `git status`: рабочее дерево чистое, `main` отслеживает `origin/main`.
-- GitHub API: репозиторий приватный, default branch `main`, HEAD `385909d`.
+- GitHub API: репозиторий приватный, default branch `main`, HEAD `5b2c9f7`.
