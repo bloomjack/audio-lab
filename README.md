@@ -100,7 +100,7 @@ python -m audio_lab.cli run --scenario plan.json --backend wdmks --allow-hardwar
 
 ## Репозиторий и данные
 
-- GitHub: https://github.com/bloomjack/ADC_Cosmos (private).
+- GitHub: https://github.com/bloomjack/audio-lab (public).
 - В Git входят исходники, тесты, docs, scripts, changelog и малые JSON/эталонные PCM.
 - Не входят: measurements/store/ (сырые захваты), Tweak_Cosmos/, MultitoneSetup/, PDF/MHTML/ZIP-справочники — см. .gitignore.
 - Большие данные хранить отдельно; при необходимости подключить Git LFS.
