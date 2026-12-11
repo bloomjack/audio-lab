@@ -1,0 +1,31 @@
+{
+  "name": "384k-level-check",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "384k-thd-level",
+      "kind": "thd_vs_level",
+      "fs": 384000,
+      "level_dbfs": -1.0,
+      "frequency": 1000.0,
+      "params": {
+        "levels_dbfs": [-60.0, -20.0, -1.0],
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    },
+    {
+      "name": "384k-noise",
+      "kind": "noise",
+      "fs": 384000,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Long 384 kHz 1 kHz check at 32-bit via WDM-KS."
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "generated": [
+    {
+      "fs": 44100,
+      "n": 131072,
+      "f0": 999.9481201171875,
+      "pcm": {
+        "file": "golden_ref_44100.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "adf4c52ae38db233d3a4617f7d9ae77197b9941968f0e7e8b93833974150b555"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 48000,
+      "n": 131072,
+      "f0": 1000.1220703125,
+      "pcm": {
+        "file": "golden_ref_48000.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "2cd01609fa1b47176356a155ddd6e8b8ff24c2e39dede9205048c96df53bb414"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 88200,
+      "n": 131072,
+      "f0": 999.9481201171875,
+      "pcm": {
+        "file": "golden_ref_88200.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "34feb707a84641abb1b97b38cb4a80a98b5771ce67e4cd38e3805aefa8934d0b"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 96000,
+      "n": 131072,
+      "f0": 999.755859375,
+      "pcm": {
+        "file": "golden_ref_96000.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "ac0c922ac09b21f76ffbd8e65db7af55f680d830ac41f457680b03ede8d4a096"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 176400,
+      "n": 131072,
+      "f0": 999.9481201171875,
+      "pcm": {
+        "file": "golden_ref_176400.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "b1848542c7b1f5196d5c8f541e19765cc5cb97b7321443cb7032016104d0c884"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 192000,
+      "n": 131072,
+      "f0": 1000.48828125,
+      "pcm": {
+        "file": "golden_ref_192000.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "b7562647a2411458139a9827fc2f66855954f48c86d7eea8e11330e60a791334"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    },
+    {
+      "fs": 384000,
+      "n": 131072,
+      "f0": 999.0234375,
+      "pcm": {
+        "file": "golden_ref_384000.pcm32",
+        "frames": 131072,
+        "channels": 1,
+        "dtype": "int32",
+        "endianness": "little",
+        "scale": 2147483647,
+        "clipped_samples": 0,
+        "bytes": 524288,
+        "sha256": "41c0ef4121896c4f4e61fe7dc226db097c71c2bfad5892b172e31893e0e5273f"
+      },
+      "expected": {
+        "thd_db": -99.54677021213342,
+        "thd_n_db": -99.53441519263626,
+        "snr_db": 125.0,
+        "sinad_db": 99.53441519263626,
+        "harmonic_dbc": [
+          -100.0,
+          -110.0,
+          -120.0
+        ]
+      },
+      "method": "reference_signal"
+    }
+  ],
+  "checks": [
+    {
+      "fs": 176400,
+      "pcm": "golden_ref_176400.pcm32",
+      "pcm_sha256": "b1848542c7b1f5196d5c8f541e19765cc5cb97b7321443cb7032016104d0c884",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.54585612569454,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53350453465488,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00029294180311,
+      "fundamental_dbfs": -0.9999999918513108,
+      "peak_dbfs": -1.0000214658234854,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 192000,
+      "pcm": "golden_ref_192000.pcm32",
+      "pcm_sha256": "b7562647a2411458139a9827fc2f66855954f48c86d7eea8e11330e60a791334",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.5458655226669,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53351362151386,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00019314656373,
+      "fundamental_dbfs": -0.9999999915461822,
+      "peak_dbfs": -1.0000205400267193,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 384000,
+      "pcm": "golden_ref_384000.pcm32",
+      "pcm_sha256": "41c0ef4121896c4f4e61fe7dc226db097c71c2bfad5892b172e31893e0e5273f",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.5459468552283,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53359502879647,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00030078855875,
+      "fundamental_dbfs": -0.9999999975662095,
+      "peak_dbfs": -1.0000211889920894,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 44100,
+      "pcm": "golden_ref_44100.pcm32",
+      "pcm_sha256": "adf4c52ae38db233d3a4617f7d9ae77197b9941968f0e7e8b93833974150b555",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.54814546114939,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53578734611794,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00028571679772,
+      "fundamental_dbfs": -0.9999999772341462,
+      "peak_dbfs": -1.0000201134341253,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 48000,
+      "pcm": "golden_ref_48000.pcm32",
+      "pcm_sha256": "2cd01609fa1b47176356a155ddd6e8b8ff24c2e39dede9205048c96df53bb414",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.54711762417969,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53476199315325,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.0001323956335,
+      "fundamental_dbfs": -0.9999999812685008,
+      "peak_dbfs": -1.0000202813482288,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 88200,
+      "pcm": "golden_ref_88200.pcm32",
+      "pcm_sha256": "34feb707a84641abb1b97b38cb4a80a98b5771ce67e4cd38e3805aefa8934d0b",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.54515487321865,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53280531480618,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00030745690468,
+      "fundamental_dbfs": -0.9999999962575907,
+      "peak_dbfs": -1.0000205173356234,
+      "clipped_samples": 0,
+      "passed": true
+    },
+    {
+      "fs": 96000,
+      "pcm": "golden_ref_96000.pcm32",
+      "pcm_sha256": "ac0c922ac09b21f76ffbd8e65db7af55f680d830ac41f457680b03ede8d4a096",
+      "expected_thd_db": -99.54677021213342,
+      "measured_thd_db": -99.54605596595613,
+      "expected_thd_n_db": -99.53441519263626,
+      "measured_thd_n_db": -99.53370445145701,
+      "expected_snr_db": 125.0,
+      "measured_snr_db": 125.00051973356037,
+      "fundamental_dbfs": -1.000000006542763,
+      "peak_dbfs": -1.0000216473522743,
+      "clipped_samples": 0,
+      "passed": true
+    }
+  ],
+  "codec": {
+    "int16": true,
+    "int24": true,
+    "int32": true
+  },
+  "all_passed": true,
+  "note": "software PCM codec loopback only; physical digital loopback not performed"
+}

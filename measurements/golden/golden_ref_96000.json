@@ -1,0 +1,28 @@
+{
+  "fs": 96000,
+  "n": 131072,
+  "f0": 999.755859375,
+  "pcm": {
+    "file": "golden_ref_96000.pcm32",
+    "frames": 131072,
+    "channels": 1,
+    "dtype": "int32",
+    "endianness": "little",
+    "scale": 2147483647,
+    "clipped_samples": 0,
+    "bytes": 524288,
+    "sha256": "ac0c922ac09b21f76ffbd8e65db7af55f680d830ac41f457680b03ede8d4a096"
+  },
+  "expected": {
+    "thd_db": -99.54677021213342,
+    "thd_n_db": -99.53441519263626,
+    "snr_db": 125.0,
+    "sinad_db": 99.53441519263626,
+    "harmonic_dbc": [
+      -100.0,
+      -110.0,
+      -120.0
+    ]
+  },
+  "method": "reference_signal"
+}

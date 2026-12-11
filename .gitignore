@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# Local measurement captures (large binary PCM/WAV)
+measurements/store/
+measurements/*.pcm32
+measurements/*.wav
+
+# Third-party Cosmos utilities and archives
+Tweak_Cosmos/
+MultitoneSetup/
+MultitoneSetup.zip
+
+# Reference material and vendor archives (kept outside Git)
+*.mhtml
+*.pdf
+*.zip
+*.7z
+*.rar
+*.thumb
+E1DA_cables-scaled.jpg
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

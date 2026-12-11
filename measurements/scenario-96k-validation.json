@@ -1,0 +1,93 @@
+{
+  "name": "96k-validation",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "96k-thd-level",
+      "kind": "thd_vs_level",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0,
+      "params": {
+        "levels_dbfs": [-60.0, -40.0, -20.0],
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    },
+    {
+      "name": "96k-thd-frequency",
+      "kind": "thd_vs_freq",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "params": {
+        "levels_dbfs": [-20.0],
+        "frequencies": [20.0, 100.0, 1000.0, 10000.0, 20000.0, 40000.0]
+      }
+    },
+    {
+      "name": "96k-noise",
+      "kind": "noise",
+      "fs": 96000,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    },
+    {
+      "name": "96k-sfdr",
+      "kind": "sfdr",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0,
+      "params": {
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    },
+    {
+      "name": "96k-imd-ccif",
+      "kind": "imd_ccif",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "params": {
+        "f1": 19000.0,
+        "f2": 20000.0
+      }
+    },
+    {
+      "name": "96k-imd-smpte",
+      "kind": "imd_smpte",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "params": {
+        "low": 60.0,
+        "high": 7000.0,
+        "sidebands": 3
+      }
+    },
+    {
+      "name": "96k-crosstalk",
+      "kind": "crosstalk",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0,
+      "params": {
+        "f0": 1000.0,
+        "driven_channel": 0
+      }
+    },
+    {
+      "name": "96k-frequency-response",
+      "kind": "frequency_response",
+      "fs": 96000,
+      "level_dbfs": -20.0,
+      "params": {
+        "frequencies": [20.0, 100.0, 1000.0, 10000.0, 20000.0, 40000.0]
+      }
+    }
+  ],
+  "notes": [
+    "96 kHz validation, 32-bit WDM-KS, stereo L/R cable; includes 40 kHz point."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "176400-level-check",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "176400-thd-level",
+      "kind": "thd_vs_level",
+      "fs": 176400,
+      "level_dbfs": -1.0,
+      "frequency": 1000.0,
+      "params": {
+        "levels_dbfs": [-60.0, -20.0, -1.0],
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    },
+    {
+      "name": "176400-noise",
+      "kind": "noise",
+      "fs": 176400,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Long 176.4 kHz 1 kHz check at 32-bit via WDM-KS."
+  ]
+}

@@ -1,0 +1,7 @@
+* text=auto
+
+*.pcm32 binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.jpeg binary

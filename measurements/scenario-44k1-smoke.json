@@ -1,0 +1,23 @@
+{
+  "name": "44k1-smoke",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "44k1-thd-level",
+      "kind": "thd_vs_level",
+      "fs": 44100,
+      "level_dbfs": -60.0,
+      "frequency": 1000.0,
+      "params": {
+        "levels_dbfs": [-60.0],
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    }
+  ],
+  "notes": [
+    "First 44.1 kHz smoke run; low level only."
+  ]
+}

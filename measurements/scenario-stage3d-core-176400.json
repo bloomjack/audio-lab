@@ -1,0 +1,45 @@
+{
+  "name": "stage3d-core-176400",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "stage3d-level",
+      "kind": "level",
+      "fs": 176400,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0
+    },
+    {
+      "name": "stage3d-dnr",
+      "kind": "dnr",
+      "fs": 176400,
+      "level_dbfs": -60.0,
+      "frequency": 1000.0,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    },
+    {
+      "name": "stage3d-multitone",
+      "kind": "multitone",
+      "fs": 176400,
+      "level_dbfs": -20.0,
+      "params": {
+        "frequencies": [1000.0, 2000.0, 5000.0]
+      }
+    },
+    {
+      "name": "stage3d-bandwidth",
+      "kind": "bandwidth",
+      "fs": 176400,
+      "params": {
+        "edges": [20.0, 1000.0, 10000.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Stage 3D core hardware smoke at 176.4/32."
+  ]
+}

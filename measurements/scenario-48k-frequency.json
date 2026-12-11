@@ -1,0 +1,30 @@
+{
+  "name": "48k-frequency-check",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "48k-thd-frequency",
+      "kind": "thd_vs_freq",
+      "fs": 48000,
+      "level_dbfs": -20.0,
+      "params": {
+        "levels_dbfs": [-20.0],
+        "frequencies": [20.0, 100.0, 1000.0, 10000.0, 20000.0]
+      }
+    },
+    {
+      "name": "48k-frequency-response",
+      "kind": "frequency_response",
+      "fs": 48000,
+      "level_dbfs": -20.0,
+      "params": {
+        "frequencies": [20.0, 100.0, 1000.0, 10000.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "48 kHz frequency-response reference for the 44.1 WDM-KS comparison."
+  ]
+}

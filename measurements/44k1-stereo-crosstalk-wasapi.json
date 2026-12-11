@@ -1,0 +1,38 @@
+{
+  "scenario": "44k1-crosstalk-both",
+  "run_label": "44k1-stereo-xtalk-wasapi",
+  "record_ids": [
+    "44k1-stereo-xtalk-wasapi-44k1-left-only-000-00",
+    "44k1-stereo-xtalk-wasapi-44k1-right-only-001-00"
+  ],
+  "results": [
+    {
+      "record_id": "44k1-stereo-xtalk-wasapi-44k1-left-only-000-00",
+      "kind": "crosstalk",
+      "results": {
+        "crosstalk": {
+          "f0": 1000.0,
+          "driven_channel": 0,
+          "measured_channel": 1,
+          "driven_amplitude": 2.8895238481037278e-08,
+          "measured_amplitude": 0.044779639669666006,
+          "crosstalk_db": 123.80508622841745
+        }
+      }
+    },
+    {
+      "record_id": "44k1-stereo-xtalk-wasapi-44k1-right-only-001-00",
+      "kind": "crosstalk",
+      "results": {
+        "crosstalk": {
+          "f0": 1000.0,
+          "driven_channel": 1,
+          "measured_channel": 0,
+          "driven_amplitude": 5.412283203536961e-08,
+          "measured_amplitude": 0.04302696157292112,
+          "crosstalk_db": 118.00720330451063
+        }
+      }
+    }
+  ]
+}

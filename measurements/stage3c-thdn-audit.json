@@ -1,0 +1,43 @@
+{
+  "fs": 384000.0,
+  "skip_s": 0.5,
+  "notch_hz": 250.0,
+  "records": [
+    {
+      "record_id": "384k-long32-384k-thd-level-000-01",
+      "pcm": "384k-long32-384k-thd-level-000-01.pcm32",
+      "pcm_sha256": "134dbfcca11167e92862c4ef24dd0bdb4079fcdc9161054af5bc51e239fe0199",
+      "analysis_frames": 2112000,
+      "f0": 999.9998658333586,
+      "notch_hz": 250.0,
+      "fundamental_dbfs_peak": -21.211017385032743,
+      "thd_db": -124.81986497969956,
+      "snr_db": 98.38973510019511,
+      "thd_n_db": -98.06961276522692,
+      "thd_n_from_components_db": -98.37986599508017,
+      "thd_n_minus_components_db": 0.3102532298532452,
+      "harmonic_power_db": -149.04118232137256,
+      "noise_power_db": -122.61105244186811,
+      "thdn_power_db": -122.29093010689992,
+      "interpretation": "thd_n includes noise inside the H2..H4 exclusion bands and higher harmonics; thd+snr excludes them, so the difference is expected"
+    },
+    {
+      "record_id": "384k-long32-384k-thd-level-000-02",
+      "pcm": "384k-long32-384k-thd-level-000-02.pcm32",
+      "pcm_sha256": "a1ef4029ce1eb511e63fa7ba458f2bafa7fc6ebb483ee88f1e83f491308578a6",
+      "analysis_frames": 2112000,
+      "f0": 999.9997043130677,
+      "notch_hz": 250.0,
+      "fundamental_dbfs_peak": -2.2678495422795404,
+      "thd_db": -106.41861319871795,
+      "snr_db": 115.25903791557197,
+      "thd_n_db": -105.89937981971644,
+      "thd_n_from_components_db": -105.88550680940962,
+      "thd_n_minus_components_db": -0.013873010306824085,
+      "harmonic_power_db": -111.69676269764389,
+      "noise_power_db": -120.53718741449791,
+      "thdn_power_db": -111.17752931864239,
+      "interpretation": "thd_n includes noise inside the H2..H4 exclusion bands and higher harmonics; thd+snr excludes them, so the difference is expected"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "name": "noise-44k1-48k",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "noise-44k1",
+      "kind": "noise",
+      "fs": 44100,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    },
+    {
+      "name": "noise-48k",
+      "kind": "noise",
+      "fs": 48000,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Zero output; compares ADC/bench noise floor at 44.1 and 48 kHz."
+  ]
+}

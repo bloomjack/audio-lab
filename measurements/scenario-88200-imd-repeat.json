@@ -1,0 +1,32 @@
+{
+  "name": "88200-imd-repeat",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "88200-imd-ccif",
+      "kind": "imd_ccif",
+      "fs": 88200,
+      "level_dbfs": -20.0,
+      "params": {
+        "f1": 19000.0,
+        "f2": 20000.0
+      }
+    },
+    {
+      "name": "88200-imd-smpte",
+      "kind": "imd_smpte",
+      "fs": 88200,
+      "level_dbfs": -20.0,
+      "params": {
+        "low": 60.0,
+        "high": 7000.0,
+        "sidebands": 3
+      }
+    }
+  ],
+  "notes": [
+    "Repeat IMD at 88.2 to check whether low IMD is repeatable."
+  ]
+}

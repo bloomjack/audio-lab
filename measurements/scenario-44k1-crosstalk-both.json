@@ -1,0 +1,33 @@
+{
+  "name": "44k1-crosstalk-both",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "44k1-left-only",
+      "kind": "crosstalk",
+      "fs": 44100,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0,
+      "params": {
+        "f0": 1000.0,
+        "driven_channel": 0
+      }
+    },
+    {
+      "name": "44k1-right-only",
+      "kind": "crosstalk",
+      "fs": 44100,
+      "level_dbfs": -20.0,
+      "frequency": 1000.0,
+      "params": {
+        "f0": 1000.0,
+        "driven_channel": 1
+      }
+    }
+  ],
+  "notes": [
+    "Check whether left-only and right-only output remain identical at the ADC."
+  ]
+}

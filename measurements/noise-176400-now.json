@@ -1,0 +1,29 @@
+{
+  "scenario": "noise-176400-now",
+  "run_label": "noise-now",
+  "record_ids": [
+    "noise-now-noise-176400-now-000-00"
+  ],
+  "results": [
+    {
+      "record_id": "noise-now-noise-176400-now-000-00",
+      "kind": "noise",
+      "results": {
+        "noise": {
+          "method": "psd-blackmanharris7",
+          "band": [
+            20.0,
+            20000.0
+          ],
+          "rms": 8.042936195979123e-07,
+          "dbfs_rms": -118.88140757355926,
+          "psd_median_dbfs_per_hz": -163.572173520779,
+          "peak_frequency": 16753.333333333332,
+          "peak_psd_dbfs_per_hz": -152.08403651858885,
+          "a_weighted_rms": 6.087955226516602e-07,
+          "a_weighted_dbfs_rms": -121.30027104770342
+        }
+      }
+    }
+  ]
+}

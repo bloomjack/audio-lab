@@ -1,0 +1,131 @@
+{
+  "scenario": "stage3d-core-176400",
+  "run_label": "stage3d-176400-v2",
+  "record_ids": [
+    "stage3d-176400-v2-stage3d-level-000-00",
+    "stage3d-176400-v2-stage3d-dnr-001-00",
+    "stage3d-176400-v2-stage3d-multitone-002-00",
+    "stage3d-176400-v2-stage3d-bandwidth-003-00"
+  ],
+  "results": [
+    {
+      "record_id": "stage3d-176400-v2-stage3d-level-000-00",
+      "kind": "level",
+      "results": {
+        "level": {
+          "fs": 176400.0,
+          "samples": 264600,
+          "rms": 0.06151555298070553,
+          "rms_dbfs": -21.21000139622715,
+          "peak": 0.08780837524682283,
+          "peak_dbfs": -21.12928117390334,
+          "peak_to_peak": 0.1741192457266152,
+          "crest_db": 3.0910201789636185,
+          "dc": 0.0007435155864269983,
+          "dc_dbfs": -62.574198457345275,
+          "clipped_samples": 0,
+          "rms_volts": null
+        }
+      }
+    },
+    {
+      "record_id": "stage3d-176400-v2-stage3d-dnr-001-00",
+      "kind": "dnr",
+      "results": {
+        "dnr": {
+          "f0": 1000.0079871900142,
+          "band": [
+            20.0,
+            20000.0
+          ],
+          "signal_dbfs_peak": -61.17846373383821,
+          "noise_dbfs_rms": -119.46751276267204,
+          "dnr_db": 119.46751276267204,
+          "notch_hz": 250.00199679750355,
+          "method": "notch-bh7"
+        }
+      }
+    },
+    {
+      "record_id": "stage3d-176400-v2-stage3d-multitone-002-00",
+      "kind": "multitone",
+      "results": {
+        "multitone": {
+          "frequencies": [
+            1000.0077338225859,
+            2000.0154676451718,
+            5000.03866911293
+          ],
+          "amplitudes": [
+            0.029030797634847293,
+            0.029028712240695247,
+            0.029030986607326746
+          ],
+          "phases": [
+            -2.7607170571134856,
+            -2.3813407255634944,
+            -1.2424429730095559
+          ],
+          "levels_dbfs": [
+            -30.742820631176485,
+            -30.743444594537635,
+            -30.742764091608418
+          ],
+          "residual_rms": 4.187343223423617e-05,
+          "residual_dbfs": -84.55092884115642,
+          "crest_db": 4.701505018250639,
+          "collisions": [],
+          "clock_ratio": 1.000007733822586,
+          "method": "lsq-grid"
+        }
+      }
+    },
+    {
+      "record_id": "stage3d-176400-v2-stage3d-bandwidth-003-00",
+      "kind": "bandwidth",
+      "results": {
+        "bands": [
+          {
+            "band": [
+              20.0,
+              1000.0
+            ],
+            "rms": 1.7128040128967482e-07,
+            "dbfs_rms": -132.315546607599,
+            "power": 2.933697586595204e-14,
+            "a_weighted_rms": 1.1324917459644269e-07,
+            "a_weighted_dbfs_rms": -135.9089991355377,
+            "total_fraction": 8.610728472166187e-08,
+            "method": "psd-blackmanharris7"
+          },
+          {
+            "band": [
+              1000.0,
+              10000.0
+            ],
+            "rms": 5.000438629608368e-07,
+            "dbfs_rms": -123.0095380123864,
+            "power": 2.5004386488479606e-13,
+            "a_weighted_rms": 5.028761829933507e-07,
+            "a_weighted_dbfs_rms": -122.96047869858944,
+            "total_fraction": 7.33906533683586e-07,
+            "method": "psd-blackmanharris7"
+          },
+          {
+            "band": [
+              10000.0,
+              20000.0
+            ],
+            "rms": 5.821150157668506e-07,
+            "dbfs_rms": -121.68952400060792,
+            "power": 3.388578915812407e-13,
+            "a_weighted_rms": 3.021168547721991e-07,
+            "a_weighted_dbfs_rms": -127.38620094799914,
+            "total_fraction": 9.945855729605563e-07,
+            "method": "psd-blackmanharris7"
+          }
+        ]
+      }
+    }
+  ]
+}

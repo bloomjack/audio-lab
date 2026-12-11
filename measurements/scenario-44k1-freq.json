@@ -1,0 +1,21 @@
+{
+  "name": "44k1-frequency-check",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "44k1-thd-frequency",
+      "kind": "thd_vs_freq",
+      "fs": 44100,
+      "level_dbfs": -60.0,
+      "params": {
+        "levels_dbfs": [-60.0],
+        "frequencies": [100.0, 1000.0, 10000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Check whether the 44.1 problem is frequency-dependent."
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "noise-176400-now",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "noise-176400-now",
+      "kind": "noise",
+      "fs": 176400,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Zero-output capture to inspect the -59 dB input indication."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "out_fs": 44100,
+  "in_fs": 48000,
+  "freq": 20000.0,
+  "dbfs_requested": -60.0,
+  "fit_amplitude_dbfs": -67.33710582261241,
+  "fit_frequency": 20000.0,
+  "residual_rms": 1.8472695479982563e-05,
+  "snr_db": 24.321988800658907,
+  "analysis_frames": 9600,
+  "overruns": 0,
+  "status_events": 0
+}

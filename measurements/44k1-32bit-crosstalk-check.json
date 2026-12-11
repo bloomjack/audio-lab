@@ -1,0 +1,38 @@
+{
+  "scenario": "44k1-crosstalk-both",
+  "run_label": "44k1-32bit-xtalk-check",
+  "record_ids": [
+    "44k1-32bit-xtalk-check-44k1-left-only-000-00",
+    "44k1-32bit-xtalk-check-44k1-right-only-001-00"
+  ],
+  "results": [
+    {
+      "record_id": "44k1-32bit-xtalk-check-44k1-left-only-000-00",
+      "kind": "crosstalk",
+      "results": {
+        "crosstalk": {
+          "f0": 1000.0,
+          "driven_channel": 0,
+          "measured_channel": 1,
+          "driven_amplitude": 5.115254593771241e-08,
+          "measured_amplitude": 0.0870079073902205,
+          "crosstalk_db": 124.61382939176565
+        }
+      }
+    },
+    {
+      "record_id": "44k1-32bit-xtalk-check-44k1-right-only-001-00",
+      "kind": "crosstalk",
+      "results": {
+        "crosstalk": {
+          "f0": 1000.0,
+          "driven_channel": 1,
+          "measured_channel": 0,
+          "driven_amplitude": 5.698355263116885e-09,
+          "measured_amplitude": 0.08737864453005983,
+          "crosstalk_db": 143.71311563233013
+        }
+      }
+    }
+  ]
+}

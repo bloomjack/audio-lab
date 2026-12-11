@@ -1,0 +1,20 @@
+{
+  "name": "44k1-response",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "44k1-frequency-response",
+      "kind": "frequency_response",
+      "fs": 44100,
+      "level_dbfs": -20.0,
+      "params": {
+        "frequencies": [20.0, 30.0, 50.0, 100.0, 200.0, 500.0, 1000.0, 2000.0, 5000.0, 10000.0, 15000.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "44.1/32 WDM-KS frequency response; phase is extracted from each tone fit."
+  ]
+}

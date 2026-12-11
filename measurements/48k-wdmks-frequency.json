@@ -1,0 +1,536 @@
+{
+  "scenario": "48k-frequency-check",
+  "run_label": "48k-wdmks-frequency",
+  "record_ids": [
+    "48k-wdmks-frequency-48k-thd-frequency-000-00",
+    "48k-wdmks-frequency-48k-thd-frequency-000-01",
+    "48k-wdmks-frequency-48k-thd-frequency-000-02",
+    "48k-wdmks-frequency-48k-thd-frequency-000-03",
+    "48k-wdmks-frequency-48k-thd-frequency-000-04",
+    "48k-wdmks-frequency-48k-frequency-response-001-00",
+    "48k-wdmks-frequency-48k-frequency-response-001-01",
+    "48k-wdmks-frequency-48k-frequency-response-001-02",
+    "48k-wdmks-frequency-48k-frequency-response-001-03",
+    "48k-wdmks-frequency-48k-frequency-response-001-04",
+    "48k-wdmks-frequency-48k-frequency-response-001-summary"
+  ],
+  "results": [
+    {
+      "record_id": "48k-wdmks-frequency-48k-thd-frequency-000-00",
+      "kind": "thd_vs_freq",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 20.0,
+          "fundamental_amplitude": 0.043000525326559826,
+          "fundamental_dbfs_peak": -27.330524774439656,
+          "harmonic_amplitudes": [
+            7.196187607290862e-07,
+            5.31859681687476e-05,
+            4.78440688940634e-07
+          ],
+          "harmonic_dbc": [
+            -95.52742568476069,
+            -58.15353383931482,
+            -99.07291308392328
+          ],
+          "thd_db": -58.152387503251205,
+          "thd_percent": 0.12370311186377952,
+          "thd_n_db": -56.807900366868296,
+          "thd_n_percent": 0.14441256494361493,
+          "snr_db": 62.55509162267,
+          "sinad_db": 56.807900366868296,
+          "residual_rms": 4.3910031140637e-05,
+          "fit": {
+            "f0": 20.0,
+            "frequencies": [
+              20.0,
+              40.0,
+              60.0,
+              80.0
+            ],
+            "amplitudes": [
+              0.043000525326559826,
+              7.196187607290862e-07,
+              5.31859681687476e-05,
+              4.78440688940634e-07
+            ],
+            "phases": [
+              2.757302433016151,
+              -2.759096168268857,
+              -1.2716272907897284,
+              -2.997956427529624
+            ],
+            "offset": 0.0007412418514140927,
+            "residual_rms": 2.2657092739837887e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-thd-frequency-000-01",
+      "kind": "thd_vs_freq",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 100.0,
+          "fundamental_amplitude": 0.04318332278069624,
+          "fundamental_dbfs_peak": -27.293678870512586,
+          "harmonic_amplitudes": [
+            4.561217806427117e-07,
+            5.366484235489606e-05,
+            6.863633695047481e-07
+          ],
+          "harmonic_dbc": [
+            -99.52470490777361,
+            -58.11252397107044,
+            -95.97523917715164
+          ],
+          "thd_db": -58.11149993837134,
+          "thd_percent": 0.12428679904323663,
+          "thd_n_db": -54.84574754766079,
+          "thd_n_percent": 0.18101419056465018,
+          "snr_db": 57.61478973977773,
+          "sinad_db": 54.84574754766079,
+          "residual_rms": 5.527308199422808e-05,
+          "fit": {
+            "f0": 100.0,
+            "frequencies": [
+              100.0,
+              200.0,
+              300.0,
+              400.0
+            ],
+            "amplitudes": [
+              0.04318332278069624,
+              4.561217806427117e-07,
+              5.366484235489606e-05,
+              6.863633695047481e-07
+            ],
+            "phases": [
+              -1.3262037010684116,
+              1.2683545785890156,
+              -0.857269718648787,
+              -0.48465351158429343
+            ],
+            "offset": 0.0007947434979334485,
+            "residual_rms": 4.018477783660606e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-thd-frequency-000-02",
+      "kind": "thd_vs_freq",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 1000.0,
+          "fundamental_amplitude": 0.043279782686536594,
+          "fundamental_dbfs_peak": -27.274298570910954,
+          "harmonic_amplitudes": [
+            6.06596994102232e-07,
+            5.37140685771502e-05,
+            5.225354783679824e-07
+          ],
+          "harmonic_dbc": [
+            -97.06769635107483,
+            -58.12394044313759,
+            -98.36338577127017
+          ],
+          "thd_db": -58.12297568111794,
+          "thd_percent": 0.12412270053306282,
+          "thd_n_db": -51.9552400623603,
+          "thd_n_percent": 0.25248640393011146,
+          "snr_db": 53.15666946842175,
+          "sinad_db": 51.9552400623603,
+          "residual_rms": 7.726949439703813e-05,
+          "fit": {
+            "f0": 1000.0,
+            "frequencies": [
+              1000.0,
+              2000.0,
+              3000.0,
+              4000.0
+            ],
+            "amplitudes": [
+              0.043279782686536594,
+              6.06596994102232e-07,
+              5.37140685771502e-05,
+              5.225354783679824e-07
+            ],
+            "phases": [
+              -0.5516141696646851,
+              -2.53135889332651,
+              1.4961719291959719,
+              2.5805962813059415
+            ],
+            "offset": 0.0007370993696579881,
+            "residual_rms": 6.72878420013515e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-thd-frequency-000-03",
+      "kind": "thd_vs_freq",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 10000.0,
+          "fundamental_amplitude": 0.04329327297617965,
+          "fundamental_dbfs_peak": -27.2715916047059,
+          "harmonic_amplitudes": [
+            1.451591120492393e-06
+          ],
+          "harmonic_dbc": [
+            -89.49152233689445
+          ],
+          "thd_db": -89.49152233689445,
+          "thd_percent": 0.003352925340828519,
+          "thd_n_db": -32.754050008682874,
+          "thd_n_percent": 2.303018886728978,
+          "snr_db": 32.75405921397422,
+          "sinad_db": 32.754050008682874,
+          "residual_rms": 0.0007050224095231167,
+          "fit": {
+            "f0": 10000.0,
+            "frequencies": [
+              10000.0,
+              20000.0
+            ],
+            "amplitudes": [
+              0.04329327297617965,
+              1.451591120492393e-06
+            ],
+            "phases": [
+              -0.15099194174203273,
+              -1.6615353765664354
+            ],
+            "offset": 0.0007459432856025398,
+            "residual_rms": 0.0007050216623419389
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-thd-frequency-000-04",
+      "kind": "thd_vs_freq",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 20000.0,
+          "fundamental_amplitude": 0.043183339564225064,
+          "fundamental_dbfs_peak": -27.293675494675774,
+          "harmonic_amplitudes": [],
+          "harmonic_dbc": [],
+          "thd_db": -Infinity,
+          "thd_percent": 0.0,
+          "thd_n_db": -26.25520891377623,
+          "thd_n_percent": 4.866755790879014,
+          "snr_db": 26.25520891377623,
+          "sinad_db": 26.25520891377623,
+          "residual_rms": 0.0014860751833056063,
+          "fit": {
+            "f0": 20000.0,
+            "frequencies": [
+              20000.0
+            ],
+            "amplitudes": [
+              0.043183339564225064
+            ],
+            "phases": [
+              0.4178266375682532
+            ],
+            "offset": 0.0007453382444800887,
+            "residual_rms": 0.0014860751833056063
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-00",
+      "kind": "frequency_response",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 20.0,
+          "fundamental_amplitude": 0.043012202234235346,
+          "fundamental_dbfs_peak": -27.328166418068854,
+          "harmonic_amplitudes": [
+            2.51226399311501e-06,
+            5.4444112818728e-05,
+            9.244644902927815e-07
+          ],
+          "harmonic_dbc": [
+            -84.67052810412282,
+            -57.952815076797,
+            -93.35402890028207
+          ],
+          "thd_db": -57.94232832032798,
+          "thd_percent": 0.1267312107447346,
+          "thd_n_db": -55.0720161190494,
+          "thd_n_percent": 0.17635963610584318,
+          "snr_db": 58.226966829758325,
+          "sinad_db": 55.0720161190494,
+          "residual_rms": 5.3638407493503144e-05,
+          "fit": {
+            "f0": 20.0,
+            "frequencies": [
+              20.0,
+              40.0,
+              60.0,
+              80.0
+            ],
+            "amplitudes": [
+              0.043012202234235346,
+              2.51226399311501e-06,
+              5.4444112818728e-05,
+              9.244644902927815e-07
+            ],
+            "phases": [
+              2.3264693892614683,
+              3.075837803384145,
+              -2.575197932683098,
+              2.674333523408197
+            ],
+            "offset": 0.0006981150445256804,
+            "residual_rms": 3.7301675507237766e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-01",
+      "kind": "frequency_response",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 100.0,
+          "fundamental_amplitude": 0.043189194679240636,
+          "fundamental_dbfs_peak": -27.292497877662058,
+          "harmonic_amplitudes": [
+            3.082834012304432e-07,
+            5.380856942592573e-05,
+            7.178545701520813e-07
+          ],
+          "harmonic_dbc": [
+            -102.92849928580908,
+            -58.09047320453955,
+            -95.58677272990806
+          ],
+          "thd_db": -58.08955779100589,
+          "thd_percent": 0.1246011671595287,
+          "thd_n_db": -55.31952844865422,
+          "thd_n_percent": 0.17140503596709425,
+          "snr_db": 58.584174344022074,
+          "sinad_db": 55.31952844865422,
+          "residual_rms": 5.234602230064084e-05,
+          "fit": {
+            "f0": 100.0,
+            "frequencies": [
+              100.0,
+              200.0,
+              300.0,
+              400.0
+            ],
+            "amplitudes": [
+              0.043189194679240636,
+              3.082834012304432e-07,
+              5.380856942592573e-05,
+              7.178545701520813e-07
+            ],
+            "phases": [
+              -0.988372682569196,
+              2.2457078192193496,
+              0.14912618593526605,
+              0.5111497859535342
+            ],
+            "offset": 0.000785576717307064,
+            "residual_rms": 3.594606796227393e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-02",
+      "kind": "frequency_response",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 1000.0,
+          "fundamental_amplitude": 0.04328659709976394,
+          "fundamental_dbfs_peak": -27.2729310829437,
+          "harmonic_amplitudes": [
+            7.926030990590495e-07,
+            5.37672182709283e-05,
+            5.556267184143515e-07
+          ],
+          "harmonic_dbc": [
+            -94.74595359540697,
+            -58.11671755364248,
+            -97.83140648744664
+          ],
+          "thd_db": -58.11531023991893,
+          "thd_percent": 0.12423228921805592,
+          "thd_n_db": -49.93348254612033,
+          "thd_n_percent": 0.31865876797012793,
+          "snr_db": 50.649476780982006,
+          "sinad_db": 49.93348254612033,
+          "residual_rms": 9.753586069620138e-05,
+          "fit": {
+            "f0": 1000.0,
+            "frequencies": [
+              1000.0,
+              2000.0,
+              3000.0,
+              4000.0
+            ],
+            "amplitudes": [
+              0.04328659709976394,
+              7.926030990590495e-07,
+              5.37672182709283e-05,
+              5.556267184143515e-07
+            ],
+            "phases": [
+              1.0791836649866968,
+              0.7028662570835049,
+              0.10639619558729821,
+              2.8147319905889705
+            ],
+            "offset": 0.0007380816034274165,
+            "residual_rms": 8.981825410845879e-05
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-03",
+      "kind": "frequency_response",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 10000.0,
+          "fundamental_amplitude": 0.043290995082145525,
+          "fundamental_dbfs_peak": -27.272048628519485,
+          "harmonic_amplitudes": [
+            1.6690563580427613e-06
+          ],
+          "harmonic_dbc": [
+            -88.27853134162544
+          ],
+          "thd_db": -88.27853134162544,
+          "thd_percent": 0.0038554354199428625,
+          "thd_n_db": -30.728974715193722,
+          "thd_n_percent": 2.907711166215,
+          "snr_db": 30.728982350545145,
+          "sinad_db": 30.728974715193722,
+          "residual_rms": 0.0008900898219762962,
+          "fit": {
+            "f0": 10000.0,
+            "frequencies": [
+              10000.0,
+              20000.0
+            ],
+            "amplitudes": [
+              0.043290995082145525,
+              1.6690563580427613e-06
+            ],
+            "phases": [
+              1.7774824680620545,
+              2.1272367465723194
+            ],
+            "offset": 0.0007468874677430524,
+            "residual_rms": 0.000890089039541119
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-04",
+      "kind": "frequency_response",
+      "results": {
+        "harmonics": {
+          "method": "fit",
+          "f0": 20000.0,
+          "fundamental_amplitude": 0.04315980822868355,
+          "fundamental_dbfs_peak": -27.29840987357751,
+          "harmonic_amplitudes": [],
+          "harmonic_dbc": [],
+          "thd_db": -Infinity,
+          "thd_percent": 0.0,
+          "thd_n_db": -24.394412646069682,
+          "thd_n_percent": 6.029473180043575,
+          "snr_db": 24.394412646069682,
+          "sinad_db": 24.394412646069682,
+          "residual_rms": 0.0018401103842760197,
+          "fit": {
+            "f0": 20000.0,
+            "frequencies": [
+              20000.0
+            ],
+            "amplitudes": [
+              0.04315980822868355
+            ],
+            "phases": [
+              -2.4448426304828916
+            ],
+            "offset": 0.0007455702961888383,
+            "residual_rms": 0.0018401103842760197
+          }
+        }
+      }
+    },
+    {
+      "record_id": "48k-wdmks-frequency-48k-frequency-response-001-summary",
+      "kind": "frequency_response_summary",
+      "results": {
+        "summary": {
+          "reference_frequency": 1000.0,
+          "reference_level_db": -27.2729310829437,
+          "passband": [
+            20.0,
+            20000.0
+          ],
+          "passband_ripple_db": 0.056117789549368524,
+          "minus3db_low": null,
+          "minus3db_high": null,
+          "stopband": null,
+          "stopband_attenuation_db": null
+        },
+        "points": [
+          {
+            "frequency": 20.0,
+            "level_db": -27.328166418068854,
+            "thd_db": -57.94232832032798,
+            "thd_n_db": -55.0720161190494
+          },
+          {
+            "frequency": 100.0,
+            "level_db": -27.292497877662058,
+            "thd_db": -58.08955779100589,
+            "thd_n_db": -55.31952844865422
+          },
+          {
+            "frequency": 1000.0,
+            "level_db": -27.2729310829437,
+            "thd_db": -58.11531023991893,
+            "thd_n_db": -49.93348254612033
+          },
+          {
+            "frequency": 10000.0,
+            "level_db": -27.272048628519485,
+            "thd_db": -88.27853134162544,
+            "thd_n_db": -30.728974715193722
+          },
+          {
+            "frequency": 20000.0,
+            "level_db": -27.29840987357751,
+            "thd_db": -Infinity,
+            "thd_n_db": -24.394412646069682
+          }
+        ]
+      }
+    }
+  ]
+}

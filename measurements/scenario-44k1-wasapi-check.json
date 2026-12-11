@@ -1,0 +1,31 @@
+{
+  "name": "44k1-wasapi-check",
+  "bench": {
+    "name": "Sonata BHD Pro -> E1DA Cosmos ADC (temporary)"
+  },
+  "steps": [
+    {
+      "name": "44k1-thd-level",
+      "kind": "thd_vs_level",
+      "fs": 44100,
+      "level_dbfs": -1.0,
+      "frequency": 1000.0,
+      "params": {
+        "levels_dbfs": [-60.0, -20.0, -1.0],
+        "f0": 1000.0,
+        "n_harmonics": 4
+      }
+    },
+    {
+      "name": "44k1-noise",
+      "kind": "noise",
+      "fs": 44100,
+      "params": {
+        "band": [20.0, 20000.0]
+      }
+    }
+  ],
+  "notes": [
+    "Compare the project runner with Multitone Analyzer using WASAPI 44.1/32."
+  ]
+}

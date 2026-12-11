@@ -1,0 +1,60 @@
+{
+  "fs": 384000,
+  "level_dbfs": -26.0,
+  "latency": {
+    "fs": 384000.0,
+    "delay_samples": -1554,
+    "delay_s": -0.004046875,
+    "correlation_peak": -0.3734440782702231,
+    "reference_samples": 384000,
+    "capture_samples": 192000,
+    "method": "xcorr-fft"
+  },
+  "drift": {
+    "nominal_fs": 384000.0,
+    "nominal_tone_hz": 1000.0,
+    "measured_tone_hz": 1000.0011060247718,
+    "drift_ppm": 1.1060247717686877,
+    "residual_rms": 0.00011030839162859253,
+    "snr_db": 48.938205283196126,
+    "samples": 3648000
+  },
+  "latency_stats": {
+    "direction": "output",
+    "frames": 384000,
+    "duration_s": 1.0,
+    "elapsed_s": 1.0159999999996217,
+    "sample_rate": 384000,
+    "channels": 2,
+    "container_bits": 32,
+    "valid_bits": null,
+    "underruns": 0,
+    "overruns": 0,
+    "status_events": 0,
+    "clipped_frames": 0,
+    "clipping_verified": false,
+    "latency_s": 0.01,
+    "notes": [
+      "loopback"
+    ]
+  },
+  "drift_stats": {
+    "direction": "output",
+    "frames": 4032000,
+    "duration_s": 10.5,
+    "elapsed_s": 10.51600000000326,
+    "sample_rate": 384000,
+    "channels": 2,
+    "container_bits": 32,
+    "valid_bits": null,
+    "underruns": 0,
+    "overruns": 0,
+    "status_events": 0,
+    "clipped_frames": 0,
+    "clipping_verified": false,
+    "latency_s": 0.01,
+    "notes": [
+      "loopback"
+    ]
+  }
+}

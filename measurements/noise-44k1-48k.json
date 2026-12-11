@@ -1,0 +1,50 @@
+{
+  "scenario": "noise-44k1-48k",
+  "run_label": "noise-44k1-48k",
+  "record_ids": [
+    "noise-44k1-48k-noise-44k1-000-00",
+    "noise-44k1-48k-noise-48k-001-00"
+  ],
+  "results": [
+    {
+      "record_id": "noise-44k1-48k-noise-44k1-000-00",
+      "kind": "noise",
+      "results": {
+        "noise": {
+          "method": "psd-blackmanharris7",
+          "band": [
+            20.0,
+            20000.0
+          ],
+          "rms": 5.625297372539186e-07,
+          "dbfs_rms": -121.98679032959728,
+          "psd_median_dbfs_per_hz": -166.6724741813726,
+          "peak_frequency": 12501.0,
+          "peak_psd_dbfs_per_hz": -155.9212437888253,
+          "a_weighted_rms": 4.392178317732282e-07,
+          "a_weighted_dbfs_rms": -124.13610076955092
+        }
+      }
+    },
+    {
+      "record_id": "noise-44k1-48k-noise-48k-001-00",
+      "kind": "noise",
+      "results": {
+        "noise": {
+          "method": "psd-blackmanharris7",
+          "band": [
+            20.0,
+            20000.0
+          ],
+          "rms": 4.303876856505875e-07,
+          "dbfs_rms": -124.31250330926915,
+          "psd_median_dbfs_per_hz": -168.84908916227874,
+          "peak_frequency": 50.0,
+          "peak_psd_dbfs_per_hz": -154.4787485002655,
+          "a_weighted_rms": 3.389765730546902e-07,
+          "a_weighted_dbfs_rms": -126.38630634741898
+        }
+      }
+    }
+  ]
+}
