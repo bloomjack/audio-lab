@@ -21,8 +21,8 @@ src/audio_lab/audio_io/wdmks.py     # 44.1 diagnostic host path
 src/audio_lab/cli.py                # команда run
 tests/test_stage3_runner.py
 tests/test_stage3_cli.py
-docs/stage3b-plan.md
-docs/stage3b-report.md
+docs/plans/stage3b-plan.md
+docs/reports/stage3b-report.md
 ```
 
 ## 3. Порядок работы

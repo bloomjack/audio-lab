@@ -29,7 +29,7 @@
 | Bit-perfect / valid bits | software codec/golden PCM; physical digital loopback отложен | `tests/test_golden_pcm.py`, `measurements/golden-report.json` | PARTIAL: software PASS, physical BLOCKED |
 | Repeatability 44.1/48/96/192/384 | WDM-KS прогоны | `docs/*-validation.md` | CONFIRMED |
 | 88.2/176.4 | запланированы | hardware switch required | PLANNED |
-| Drift | `estimate_tone_drift` | `docs/384k-timing.md` | CONFIRMED relative (~1 ppm) |
+| Drift | `estimate_tone_drift` | `docs/validation/384k-timing.md` | CONFIRMED relative (~1 ppm) |
 | Round-trip latency | `estimate_latency` | нет синхромаркера/меток | BLOCKED |
 | FFT coherent gain/ENBW | `windows.py` | `test_windows.py` | CONFIRMED |
 | PSD Parseval/one-sided | `psd.py` | `test_psd.py` | CONFIRMED (rect/BH7) |

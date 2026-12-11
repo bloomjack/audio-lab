@@ -30,11 +30,11 @@ src/audio_lab/signals/{__init__,generate,quantize}.py
 src/audio_lab/measurements/{__init__,harmonics}.py
 tests/{test_units,test_windows,test_signals,test_fft,test_psd,test_fit,test_power,test_measurements}.py
 scripts/stage1_metrics.py
-docs/ADR-001-stack.md
-docs/units-and-formulas.md
-docs/numerical-limits.md
-docs/architecture.md
-docs/stage1-report.md
+docs/decisions/ADR-001-stack.md
+docs/reference/units-and-formulas.md
+docs/reference/numerical-limits.md
+docs/reference/architecture.md
+docs/reports/stage1-report.md
 ```
 
 Существующий репозиторий кода не содержал (только исходные документы/бинарники).
@@ -78,11 +78,11 @@ Reference 48 кГц, N=131072:
 - PSD Parseval (rect): относительная ошибка **1.7e-16**;
 - BH7: coherent gain 0.27105140069342, ENBW 2.631905 бина (1.927665 Гц при 48 кГц).
 
-Численные ограничения и причины отличий — `docs/numerical-limits.md`.
+Численные ограничения и причины отличий — `docs/reference/numerical-limits.md`.
 
 ## 5. Исследование библиотек (ADR)
 
-Кратко (детали и ссылки — `docs/ADR-001-stack.md`):
+Кратко (детали и ссылки — `docs/decisions/ADR-001-stack.md`):
 
 - **pyfar 0.8.1, MIT** — 63 файла тестов, FFT-обёртка использует SciPy; Beta,
   тяжёлые зависимости. Не runtime; возможен опциональный cross-check.
@@ -123,7 +123,7 @@ Reference 48 кГц, N=131072:
 
 - [x] `pytest` проходит (90/90).
 - [x] Формулы, единицы, допуски, тестовые векторы опубликованы
-      (`docs/units-and-formulas.md`, `docs/numerical-limits.md`).
+      (`docs/reference/units-and-formulas.md`, `docs/reference/numerical-limits.md`).
 - [x] Независимые аналитические эталоны: THD из амплитуд, формулы окон/ENBW,
       Parseval, fit vs spectral; тестируемая функция не используется как эталон.
 - [x] Уровни −1…−140 dBFS, Fs 44.1…384 кГц, FFT 64k…512k, DC, clipping,

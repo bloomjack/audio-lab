@@ -32,7 +32,7 @@
 
 
 
-Матрица: `docs/stage3c-inventory.md`. Кратко:
+Матрица: `docs/reference/stage3c-inventory.md`. Кратко:
 
 - CONFIRMED: хранение PCM/JSON/SQLite, единицы, FFT/PSD формулы, THD/SNR,
 
@@ -130,7 +130,7 @@
 2. **Physical digital loopback/контрольный поток отложен.** Software PCM-codec
    int16/24/32 и golden PCM 7 Fs — **PASS**; физический bit-perfect/valid bits
    — **BLOCKED/DEFERRED**; активность младших бит не считать доказательством.
-   См. `docs/golden-pcm.md`.
+   См. `docs/reference/golden-pcm.md`.
 
 3. **Синхронизированного маркера/меток callback нет.** Абсолютный
 
@@ -140,7 +140,7 @@
 
 4. **AES17:** текущий метод остаётся **AES17-like**. Варианты:
 
-   `docs/stage3c-aes17-options.md`; рекомендация — оставить A до получения
+   `docs/decisions/stage3c-aes17-options.md`; рекомендация — оставить A до получения
 
    текста стандарта, B — после согласования ревизии.
 
@@ -154,7 +154,7 @@
 
    176.4/32 подтверждён по THD/THD+N/SNR/АЧХ (THD+N −105.43, SNR 111.95,
    ripple 0.035, crosstalk −143.0); IMD 88.2/176.4 стабильно хуже и не
-   принят. См. `docs/88k-validation.md`, `docs/176k-validation.md`.
+   принят. См. `docs/validation/88k-validation.md`, `docs/validation/176k-validation.md`.
 
 
 

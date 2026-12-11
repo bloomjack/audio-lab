@@ -58,7 +58,7 @@ python -m audio_lab.cli plan --profile ak4499ex --allow-loud --json-out plan.jso
 
 1. **44.1-семейство** остаётся частично подтверждённым: WASAPI-путь
    нетранспарентен, а в Cosmos нужно проверить PCM-фильтр и 2ch MODE. Это не
-   блокирует Stage 3A; подробности — `docs/44k1-validation.md`.
+   блокирует Stage 3A; подробности — `docs/validation/44k1-validation.md`.
 2. **Абсолютная калибровка** не выполнена: API готов, но напряжение RMS/peak
    и реальный анкор 4.5 В должен подтвердить оператор.
 3. **IMD-нормирование** в текущей реализации — суммарная мощность продуктов
@@ -75,7 +75,7 @@ python -m audio_lab.cli plan --profile ak4499ex --allow-loud --json-out plan.jso
 ## 4. Следующий шаг
 
 1. ~~Добавить аппаратный runner~~ — реализован в Stage 3B, см.
-   `docs/stage3b-report.md`.
+   `docs/reports/stage3b-report.md`.
 2. Подключить калибровку АЦП и абсолютные вольты.
 3. После стабилизации компонентов — GUI в реальном времени: статус стенда,
    спектр, уровень, under/over/clip, температура/режим DUT (если доступны).

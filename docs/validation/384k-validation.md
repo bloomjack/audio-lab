@@ -1,7 +1,7 @@
 # 384 кГц — результаты проверки (2026-12-11)
 
-**Статус:** 384/32 подтверждён на WDM-KS в полосе 20 Гц–20 кГц. Текущая
-конфигурация стенда — 384 кГц, 32 бита, стерео-кабель L/R, Tweak Cosmos закрыт.
+**Стенд:** Sonata BHD Pro → E1DA Cosmos ADC, 384/32, WDM-KS,
+стерео L/R, Tweak Cosmos закрыт.
 
 ## 1. 1 кГц
 
@@ -50,4 +50,4 @@
   повторный `query_devices`/переподключение восстанавливает.
 - 160 кГц: −17.8 дБ; это не полная полоса 384 кГц, а ограничение стенда.
 - 768 кГц не проверялся.
-- Drift/latency/valid bits: `docs/384k-timing.md` (drift ~1.1 ppm; latency WIP).
+- Drift/latency/valid bits: `docs/validation/384k-timing.md` (drift ~1.1 ppm; latency WIP).

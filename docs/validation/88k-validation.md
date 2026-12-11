@@ -1,8 +1,7 @@
 # 88.2 кГц — результаты проверки (2026-12-11)
 
-**Статус:** 88.2/32 **THD/THD+N/SNR/АЧХ подтверждены через WDM-KS** после
-закрытия Multitone Analyzer (он держал WDM-KS endpoint Cosmos). IMD 88.2
-пока не принят. Текущий стенд — 88.2/32.
+**Стенд:** Sonata BHD Pro → E1DA Cosmos ADC, 88.2/32, WDM-KS,
+стерео L/R; Multitone Analyzer и Tweak Cosmos закрыты. IMD 88.2 не принят.
 
 ## 1. 1 кГц
 
@@ -43,4 +42,3 @@ THD/THD+N/SNR/АЧХ подтверждены; IMD-пункт 88.2 пока не
 - Tweak Cosmos также закрывать.
 - Абсолютная калибровка NOT_APPLICABLE (нет AC-эталона).
 - Latency BLOCKED; valid bits BLOCKED/DEFERRED.
-- 176.4 ждёт переключения аппарата.
