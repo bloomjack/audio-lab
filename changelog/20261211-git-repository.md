@@ -2,7 +2,7 @@
 
 ## Сделано
 
-- Создан приватный репозиторий `bloomjack/ADC_Cosmos`.
+- Создан репозиторий `bloomjack/ADC_Cosmos`; позже переименован в `bloomjack/audio-lab` и открыт публично.
 - Инициализирован Git, ветка `main`.
 - Первый коммит `385909d`: исходники, тесты, `docs/`, `scripts/`, `changelog/`, малые JSON-результаты и golden PCM.
 - Настроен remote `origin` и выполнен push в `main`.
